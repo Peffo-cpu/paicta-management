@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Programme Administration System</title>
+
+
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="{% url 'dashboard' %}">
+            School Management
+        </a>
+
+        <div class="navbar-nav ms-auto">
+            {% if user.is_authenticated %}
+                <a class="nav-link" href="{% url 'dashboard' %}">
+                    Dashboard
+                </a>
+                <a class="nav-link" href="{% url 'students' %}">
+                    Students
+                </a>
+                <a class="nav-link" href="{% url 'results' %}">
+                    Results
+                </a>
+                <a class="nav-link" href="{% url 'logout' %}">
+                    Logout
+                </a>
+            {% endif %}
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+
+            <div class="alert alert-info">
+                {{ message }}
+            </div>
+
+</div>
+
+
+
+</body>
+</html>

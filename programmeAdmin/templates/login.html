@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Programme Administration System</title>
+
+
+</head>
+
+<div class="card" style="max-width: 400px; margin: 50px auto;">
+    <h2>Administrator Login</h2>
+    <p>Please log in to continue.</p>
+
+    <form method="POST">
+        <label>Username</label>
+        <input type="text" name="username" placeholder="Enter username" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+
+        <button type="submit" class="btn" style="width: 100%;">Login</button>
+    </form>
+
+        <p style="color: red;">{{ error }}</p>
+</div>
